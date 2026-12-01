@@ -2113,7 +2113,8 @@ body{font-family:Inter,Arial,Helvetica,sans-serif;color:#2a2a2a}
 }
 @media(min-width:768px){
   .information-challenge .container{grid-template-columns:minmax(0,1fr) 360px}
-  .information-challenge .morning-player{width:360px;justify-self:center}
+  .information-challenge .challenge-intro{align-self:center}
+  .information-challenge .morning-player{width:360px;justify-self:center;grid-row:1}
 }
 @media(max-width:767px){
   .information-challenge .morning-player{max-width:360px;padding:20px}
