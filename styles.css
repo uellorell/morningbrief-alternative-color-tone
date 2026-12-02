@@ -2138,5 +2138,6 @@ body{font-family:Inter,Arial,Helvetica,sans-serif;color:#2a2a2a}
   .information-challenge .challenge-intro{grid-column:2}
 }
 @media(max-width:767px){
+  .hero-visual img{transform:none}
   .information-challenge .morning-player{zoom:.85;margin-block:calc(40px / .85)}
 }
