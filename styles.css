@@ -2130,6 +2130,7 @@ body{font-family:Inter,Arial,Helvetica,sans-serif;color:#2a2a2a}
 .hero-visual img{transform:scale(1.2)}
 .product-experience{background:#eff8fc}
 .product-experience .feature-icon{background:#0a5388}
+.information-challenge .morning-player{margin-block:40px}
 
 @media(min-width:768px){
   .information-challenge .container{grid-template-columns:360px minmax(0,1fr)}
@@ -2137,5 +2138,5 @@ body{font-family:Inter,Arial,Helvetica,sans-serif;color:#2a2a2a}
   .information-challenge .challenge-intro{grid-column:2}
 }
 @media(max-width:767px){
-  .information-challenge .morning-player{zoom:.85}
+  .information-challenge .morning-player{zoom:.85;margin-block:calc(40px / .85)}
 }
