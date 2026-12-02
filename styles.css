@@ -1420,6 +1420,7 @@ body{font-family:Inter,Arial,Helvetica,sans-serif;color:#2a2a2a}
   .daily-simple{position:relative;z-index:1;padding:44px 0 0}
   .daily-simple .daily-layout{grid-template-columns:1fr;gap:24px}
   .daily-simple .daily-product-visual{justify-self:center;padding-bottom:0}
+  .daily-simple .daily-product-visual img{filter:drop-shadow(0 12px 20px rgba(18,59,87,.12))}
   .final-cta{padding:22px 0 48px}
   .final-cta .final-grid{width:calc(100% - 40px);grid-template-columns:1fr;min-height:0;padding:32px 28px;gap:28px;text-align:left}
   .final-cta .final-copy h2{font-size:28px}
