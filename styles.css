@@ -1417,7 +1417,7 @@ body{font-family:Inter,Arial,Helvetica,sans-serif;color:#2a2a2a}
   .product-experience .feature-list{grid-template-columns:1fr;gap:24px;margin-top:36px}
   .product-experience .feature{gap:12px}
   .product-experience .feature-icon{flex-basis:40px;width:40px;height:40px;margin:0}
-  .daily-simple{padding:44px 0 0}
+  .daily-simple{position:relative;z-index:1;padding:44px 0 0}
   .daily-simple .daily-layout{grid-template-columns:1fr;gap:24px}
   .daily-simple .daily-product-visual{justify-self:center;padding-bottom:0}
   .final-cta{padding:22px 0 48px}
