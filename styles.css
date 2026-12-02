@@ -2126,3 +2126,16 @@ body{font-family:Inter,Arial,Helvetica,sans-serif;color:#2a2a2a}
   color:#fff!important;
   opacity:1
 }
+
+.hero-visual img{transform:scale(1.2)}
+.product-experience{background:#eff8fc}
+.product-experience .feature-icon{background:#0a5388}
+
+@media(min-width:768px){
+  .information-challenge .container{grid-template-columns:360px minmax(0,1fr)}
+  .information-challenge .morning-player{grid-column:1}
+  .information-challenge .challenge-intro{grid-column:2}
+}
+@media(max-width:767px){
+  .information-challenge .morning-player{zoom:.85}
+}
