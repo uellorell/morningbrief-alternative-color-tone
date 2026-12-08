@@ -2137,7 +2137,14 @@ body{font-family:Inter,Arial,Helvetica,sans-serif;color:#2a2a2a}
 .information-challenge .morning-player{margin-block:40px}
 
 @media(min-width:768px){
-  .product-experience{height:570px;padding-block:80px}
+  .product-experience{height:auto;padding-block:120px 158px}
+  .information-challenge .challenge-intro h2,
+  .product-experience .product-copy>h2,
+  .daily-simple .daily-header h2{font-size:40px}
+  .information-challenge .challenge-intro>p,
+  .product-experience .product-lead,
+  .product-experience .feature p,
+  .daily-simple .daily-header>p{font-size:16px}
   .information-challenge .container{grid-template-columns:306px minmax(0,1fr);align-items:center}
   .information-challenge .morning-player{grid-column:1;max-width:none;zoom:.85;margin-block:0}
   .information-challenge .challenge-intro{grid-column:2}
