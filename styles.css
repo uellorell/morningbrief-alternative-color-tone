@@ -2153,6 +2153,7 @@ body{font-family:Inter,Arial,Helvetica,sans-serif;color:#2a2a2a}
 }
 @media(max-width:767px){
   .hero-visual img{transform:none}
+  .information-challenge .container{gap:40px}
   .information-challenge .challenge-intro{text-align:center}
   .information-challenge .challenge-intro h2{font-size:28px}
   .information-challenge .challenge-intro h2,
